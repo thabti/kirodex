@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T17:25:52Z",
+  "updated_at": "2026-12-17T13:32:04Z",
   "releases": [
     {
       "tag": "v0.66.1",
       "published": "2026-08-14T07:10:10Z",
-      "total": 137,
-      "update_checks": 1015,
+      "total": 138,
+      "update_checks": 1053,
       "assets": [
         {
           "name": "Kirodex_0.66.1_aarch64.dmg",
@@ -14,7 +14,7 @@
         },
         {
           "name": "Kirodex_0.66.1_amd64.AppImage",
-          "downloads": 40,
+          "downloads": 41,
           "platform": "linux"
         },
         {
@@ -3603,11 +3603,11 @@
     }
   ],
   "totals": {
-    "all": 1854,
-    "update_checks": 11673,
+    "all": 1855,
+    "update_checks": 11711,
     "macos": 795,
     "windows": 578,
-    "linux": 481
+    "linux": 482
   },
   "homebrew_tap": null
 }
