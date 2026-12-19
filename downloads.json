@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T13:05:10Z",
+  "updated_at": "2026-12-19T12:35:27Z",
   "releases": [
     {
       "tag": "v0.66.1",
       "published": "2026-08-14T07:10:10Z",
       "total": 138,
-      "update_checks": 1098,
+      "update_checks": 1145,
       "assets": [
         {
           "name": "Kirodex_0.66.1_aarch64.dmg",
@@ -3604,7 +3604,7 @@
   ],
   "totals": {
     "all": 1857,
-    "update_checks": 11756,
+    "update_checks": 11803,
     "macos": 795,
     "windows": 578,
     "linux": 484
